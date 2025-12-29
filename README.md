@@ -39,5 +39,4 @@
 SSH 连接到服务器后，复制并执行以下命令：
 
 ```bash
-# 请将下面的链接替换为你 Gist 的真实 Raw 链接
-bash <(curl -sL https://gist.githubusercontent.com/你的用户名/xxxx/raw/setup.sh)
+bash <(curl -sL https://raw.githubusercontent.com/sumisola/racknerd-trojan-script/main/setup.sh)
